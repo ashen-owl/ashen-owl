@@ -23,13 +23,19 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 
+
 ## 🚀 Selected Projects
 
 ### [Veymur Sensor](https://github.com/Veymur/sensor)
 
-An open-source Android workout recorder with Polar Verity Sense integration, real-time heart rate monitoring, GPS tracking, and on-device workout history.
-
 **Tech stack:** Kotlin, TypeScript, React Native, Expo, Android SDK, Polar BLE SDK, SQLCipher.
+
+[GitHub Releases](https://github.com/Veymur/sensor/releases)
+
+<details>
+<summary><b>Project details & my contributions</b></summary>
+
+An open-source Android workout recorder with Polar Verity Sense integration, real-time heart rate monitoring, GPS tracking, and on-device workout history.
 
 **Key contributions:**
 
@@ -40,19 +46,24 @@ An open-source Android workout recorder with Polar Verity Sense integration, rea
 - Wrote unit tests for data normalization, session aggregation, and recording logic.
 - Contributed to [hardware integration and the native recording bridge](https://github.com/Veymur/sensor/pull/12).
 
-[Source code](https://github.com/Veymur/sensor) | [GitHub Releases](https://github.com/Veymur/sensor/releases)
+</details>
 
 ---
 
 ### [Pixel Pint Arcade](https://github.com/arco9-lab/pixel-pint-arcade)
 
-A full-stack publishing platform for gaming articles, featuring a pixel-art interface, searchable content, reader interactions, authentication, and an admin publishing workflow.
-
 **Tech stack:** Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, Docker, Playwright, Vitest, GitHub Actions.
+
+[Live demo](https://pixel-pint-arcade.vercel.app)
+
+<details>
+<summary><b>Project details & my contributions</b></summary>
+
+A full-stack publishing platform for gaming articles, featuring a pixel-art interface, searchable content, reader interactions, authentication, and an admin publishing workflow.
 
 **Key contributions:**
 
-- Implemented a [Dockerfile and Docker Compose setup](https://github.com/arco9-lab/pixel-pint-arcade/pull/18) for the application and database.
+- Implemented a [Dockerfile and Docker Compose setup](https://github.com/arco9-lab/pixel-pint-arcade/pull/18).
 - Configured a [CI pipeline with GitHub Actions](https://github.com/arco9-lab/pixel-pint-arcade/pull/23).
 - Developed [Playwright E2E tests](https://github.com/arco9-lab/pixel-pint-arcade/pull/26) covering authentication, admin publishing, access control, and rate limiting.
 - Implemented user account and authentication features.
@@ -60,15 +71,20 @@ A full-stack publishing platform for gaming articles, featuring a pixel-art inte
 - Contributed to [PostgreSQL schema design and Prisma migrations](https://github.com/arco9-lab/pixel-pint-arcade/pull/10).
 - Implemented [demo account flows and database seeding](https://github.com/arco9-lab/pixel-pint-arcade/pull/22).
 
-[Source code](https://github.com/arco9-lab/pixel-pint-arcade) | [Live demo](https://pixel-pint-arcade.vercel.app)
+</details>
 
 ---
 
 ### [Lens Forge](https://github.com/ashen-owl/lens-forge)
 
-An embeddable eyewear lens configurator that guides shoppers through lens selection, coatings, prescription entry, and dynamic pricing, with seamless integration into the host e-commerce platform.
-
 **Tech stack:** React, TypeScript, Redux Toolkit, Ant Design, Formik, Yup, Sass, Jest, GitHub Actions.
+
+[Live demo](https://ashen-owl.github.io/lens-forge/)
+
+<details>
+<summary><b>Project details & my contributions</b></summary>
+
+An embeddable eyewear lens configurator that guides shoppers through lens selection, coatings, prescription entry, and dynamic pricing, with integration into the host e-commerce platform.
 
 **Key contributions:**
 
@@ -76,19 +92,24 @@ An embeddable eyewear lens configurator that guides shoppers through lens select
 - Implemented [REST API integration and a contract-compatible mock API](https://github.com/ashen-owl/lens-forge/tree/main/src/api).
 - Developed dynamic pricing, interactive lens previews, and complex product configuration logic.
 - Implemented prescription forms, validation, and photo upload functionality.
-- Built [typed custom events for host-store integration](https://github.com/ashen-owl/lens-forge/blob/main/src/helpers/hostEvents.ts), including add-to-cart events.
+- Built [typed custom events for host-store integration](https://github.com/ashen-owl/lens-forge/blob/main/src/helpers/hostEvents.ts).
 - Wrote [unit tests for business logic and API payload generation](https://github.com/ashen-owl/lens-forge/blob/main/src/helpers/useCreateRequestJson.test.ts).
-- Configured a [CI/CD pipeline](https://github.com/ashen-owl/lens-forge/blob/main/.github/workflows/deploy.yml) covering linting, type checking, testing, building, and automated deployment.
+- Configured a [CI/CD pipeline](https://github.com/ashen-owl/lens-forge/blob/main/.github/workflows/deploy.yml) covering linting, type checking, testing, building, and deployment.
 
-[Source code](https://github.com/ashen-owl/lens-forge) | [Live demo](https://ashen-owl.github.io/lens-forge/)
+</details>
 
 ---
 
 ### [EyeBook](https://github.com/ashen-owl/eyeBook)
 
-An appointment booking application for eye-care services, covering service selection, insurance options, doctor availability, scheduling, patient details, and booking confirmation.
-
 **Tech stack:** React, TypeScript, Redux Toolkit, Ant Design, Formik, Yup, SCSS, JSON-RPC.
+
+[Live demo](https://ashen-owl.github.io/eyeBook/)
+
+<details>
+<summary><b>Project details & my contributions</b></summary>
+
+An appointment booking application for eye-care services, covering service selection, insurance options, doctor availability, scheduling, patient details, and booking confirmation.
 
 **Key contributions:**
 
@@ -100,7 +121,8 @@ An appointment booking application for eye-care services, covering service selec
 - Developed patient information forms with input validation and phone number masking.
 - Implemented booking confirmation and calendar export functionality.
 
-[Source code](https://github.com/ashen-owl/eyeBook) | [Live demo](https://ashen-owl.github.io/eyeBook/)
+</details>
+
 
 ## 📫 Get in Touch
 
