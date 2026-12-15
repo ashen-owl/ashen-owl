@@ -24,6 +24,12 @@
 - [**Image Atlas Matcher**](https://github.com/ashen-owl/image-atlas-matcher) — a TypeScript application for matching uploaded images against an image atlas in JSON format.
 - [**Weather App**](https://github.com/ashen-owl/weather-app) — a React and TypeScript weather dashboard with current conditions and a five-day forecast.
 
+## 🤝 Organization & Team Projects
+
+- [**Pixel Pint Arcade**](https://github.com/arco9-lab/pixel-pint-arcade) — a retro gaming blog with a pixel-art UI, searchable articles, reader interactions, authentication, and an admin publishing workflow. [Live demo](https://pixel-pint-arcade.vercel.app)
+- [**Project Lingua**](https://github.com/arco9-lab/project-lingua) — a landing page for an online English language school, built with Astro and TypeScript. [Live demo](https://arco9-lab.github.io/project-lingua/)
+- [**Sensor**](https://github.com/Veymur/sensor) — an open-source Android workout and heart-rate recorder with Polar Verity Sense integration, GPS tracking, and on-device workout history.
+
 ## 📫 Get in Touch
 
 Feel free to explore my work or reach out through [my portfolio](https://ashen-owl.vercel.app/).
